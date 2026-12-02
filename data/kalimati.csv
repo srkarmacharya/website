@@ -1370,3 +1370,120 @@ date,commodity,unit,min,max,avg
 2026-12-01,Turnip A,KG,100,130,115
 2026-12-01,Water Melon(Green),KG,70,80,75
 2026-12-01,Yam,KG,70,80,75
+2026-12-02,Amla,KG,70,80,75
+2026-12-02,Apple(Fuji),KG,300,350,325
+2026-12-02,Apple(Jumla),Kg,250,350,300
+2026-12-02,Apple(Mustang),Kg,200,250,225
+2026-12-02,Arum,KG,60,70,65
+2026-12-02,Avocado,KG,250,350,300
+2026-12-02,Bakula,KG,100,120,110
+2026-12-02,Bamboo Shoot,KG,140,160,150
+2026-12-02,Banana(Malbhog),Doz,100,150,125
+2026-12-02,Banana(Nepali),Per Dozen,100,150,125
+2026-12-02,Barela,KG,50,60,55
+2026-12-02,Bitter Gourd,KG,70,80,75
+2026-12-02,Bottle Gourd,KG,70,80,75
+2026-12-02,Brd Leaf Mustard,KG,50,80,65
+2026-12-02,Brinjal Long,KG,30,40,35
+2026-12-02,Brinjal Round,KG,40,60,47.5
+2026-12-02,Broccoli,KG,120,140,127.5
+2026-12-02,Cabbage(Local),KG,20,30,25
+2026-12-02,Capsicum,KG,80,100,90
+2026-12-02,Carrot(Local),KG,90,100,95
+2026-12-02,Carrot(Terai),KG,70,80,75
+2026-12-02,Cauli Local,KG,20,30,25
+2026-12-02,Cauli Local(Jyapu),KG,40,50,45
+2026-12-02,Cauli Terai,KG,15,25,18.75
+2026-12-02,Celery,KG,400,500,450
+2026-12-02,Chilli Dry,KG,500,550,531.67
+2026-12-02,Chilli Green(Akbare),KG,300,400,337.5
+2026-12-02,Chilli Green(Bullet),KG,70,80,76.67
+2026-12-02,Chilli Green(Long),KG,50,70,61
+2026-12-02,Chilli Green(Machhe),KG,100,120,108.33
+2026-12-02,Christophine,KG,15,20,17.5
+2026-12-02,Clive Dry,KG,180,200,190
+2026-12-02,Clive Green,KG,100,150,125
+2026-12-02,Coconut(Green),Kg,150,200,175
+2026-12-02,Coconut(Tender),Kg,60,80,70
+2026-12-02,Coriander Green,KG,80,120,100
+2026-12-02,Cow pea(Long),KG,90,100,95
+2026-12-02,Cowpea(Short),KG,60,70,65
+2026-12-02,Cress Leaf,KG,100,150,125
+2026-12-02,Cucumber(Hybrid),KG,30,40,35
+2026-12-02,Cucumber(Local),KG,60,80,71.67
+2026-12-02,Cucumber(LocalCross),Kg,60,80,71.67
+2026-12-02,Dragon Fruit(Nepali),Kg,400,500,450
+2026-12-02,Drumstick,KG,250,300,275
+2026-12-02,Fennel Leaf,KG,100,120,110
+2026-12-02,Fenugreek Leaf,KG,100,120,110
+2026-12-02,Fish Dry,KG,800,1000,900
+2026-12-02,Fish Fresh(Bachuwa),KG,280,330,305
+2026-12-02,Fish Fresh(Chhadi),KG,300,350,325
+2026-12-02,Fish Fresh(Rahu),KG,340,370,355
+2026-12-02,French Bean(Hybrid),KG,70,90,77.5
+2026-12-02,French Bean(Local),KG,70,90,77.5
+2026-12-02,French Bean(Rajma),KG,100,130,120
+2026-12-02,Garlic Dry Chinese,KG,230,260,246.67
+2026-12-02,Garlic Dry Nepali,KG,230,260,246.67
+2026-12-02,Garlic Green,KG,100,150,125
+2026-12-02,Ginger,KG,80,100,90
+2026-12-02,Grapes(Black),KG,500,600,550
+2026-12-02,Grapes(Green),KG,400,500,450
+2026-12-02,Green Peas,KG,100,120,112
+2026-12-02,Guava,KG,200,250,225
+2026-12-02,Gundruk,KG,300,350,325
+2026-12-02,King Oyster,Kg,300,320,310
+2026-12-02,Kiwi,KG,250,350,300
+2026-12-02,Lemon,KG,50,60,55
+2026-12-02,Lentinula Edodes,Kg,800,1000,900
+2026-12-02,Lettuce,KG,100,150,125
+2026-12-02,Lime,KG,200,300,250
+2026-12-02,Mandarin,KG,150,200,175
+2026-12-02,Mint,KG,600,700,650
+2026-12-02,Mombin,KG,90,100,95
+2026-12-02,Mushroom(Button),KG,280,330,302.5
+2026-12-02,Mushroom(Kanya),KG,200,250,227.5
+2026-12-02,Mustard Leaf,KG,50,80,65
+2026-12-02,Okra,KG,90,100,98
+2026-12-02,Onion Dry (Indian),KG,68,72,69.71
+2026-12-02,Onion Green,KG,100,150,125
+2026-12-02,Orange(Indian),KG,100,120,110
+2026-12-02,Orange(Nepali),KG,100,130,115
+2026-12-02,Papaya(Indian),KG,100,120,110
+2026-12-02,Papaya(Nepali),KG,50,60,55
+2026-12-02,Parsley,KG,2400,2800,2600
+2026-12-02,Pear(Chinese),KG,250,300,275
+2026-12-02,Pineapple,1 Pc,150,200,175
+2026-12-02,Pointed Gourd(Local),KG,90,100,95
+2026-12-02,Pointed Gourd(Terai),KG,100,120,110
+2026-12-02,Pomegranate,KG,350,400,375
+2026-12-02,Potato Red(Indian),KG,32,38,36
+2026-12-02,Potato Red(Long),KG,45,50,47.5
+2026-12-02,Potato Red(Round),KG,45,50,47.5
+2026-12-02,Potato White,KG,32,36,33.83
+2026-12-02,Pumpkin,KG,60,70,65
+2026-12-02,Raddish Red,KG,20,30,25
+2026-12-02,Raddish White(Hybrid),KG,20,30,25
+2026-12-02,Red Cabbbage,KG,150,180,165
+2026-12-02,Sarifa,KG,250,300,275
+2026-12-02,Smooth Gourd,KG,80,90,85
+2026-12-02,Spinach Leaf,KG,100,120,110
+2026-12-02,Sponge Gourd,KG,80,90,85
+2026-12-02,Squash(Long),KG,30,40,35
+2026-12-02,Squash(Round),KG,30,40,35
+2026-12-02,Strawberry,KG,400,500,450
+2026-12-02,Sugarbeet,KG,80,90,85
+2026-12-02,Sweet Orange,KG,150,200,175
+2026-12-02,Sweet Potato,KG,60,70,65
+2026-12-02,Sword Bean,KG,80,90,85
+2026-12-02,Tamarind,KG,160,180,170
+2026-12-02,Tofu,KG,140,160,150
+2026-12-02,Tomato Big(Indian),KG,60,70,65
+2026-12-02,Tomato Big(Nepali),KG,60,70,65
+2026-12-02,Tomato Small(Local),KG,20,30,25
+2026-12-02,Tomato Small(Terai),KG,35,50,43.5
+2026-12-02,Tomato Small(Tunnel),KG,35,50,42.92
+2026-12-02,Tree Tomato,Kg,100,150,117.5
+2026-12-02,Turnip A,KG,100,120,110
+2026-12-02,Water Melon(Green),KG,70,80,75
+2026-12-02,Yam,KG,80,90,85
